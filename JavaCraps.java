@@ -52,12 +52,12 @@ public class JavaCraps {
                     System.out.println("Press Enter to roll for the point...");
                     input.nextLine(); 
                     
-                    die1 = (int)(Math.random() * 6) + 1;
-                    die2 = (int)(Math.random() * 6) + 1;
+                    int die1 = (int)(Math.random() * 6) + 1;
+                    int die2 = (int)(Math.random() * 6) + 1;
                     currentRoll = die1 + die2;
                     
-                    boolean dcondition = !(currentRoll == point || currentRoll == 7);
-                    
+                    dcondition = !(currentRoll == point || currentRoll == 7);
+
                     System.out.println("You rolled a " + currentRoll);
                 }
                 
@@ -76,7 +76,7 @@ public class JavaCraps {
             // TODO 5: String .equals() method
             // We cannot use == to compare Strings in Java because they are Objects.
             // Update the condition below to check if 'response' equals "yes".
-            if (missingSomthinghere) {
+            if (response.equals("yes")) {
                 keepPlaying = true;
             } else {
                 keepPlaying = false;
