@@ -21,6 +21,20 @@ Day 3:
   <img width="837" height="136" alt="image" src="https://github.com/user-attachments/assets/29695094-3ce1-4216-bc9f-d35e90d532a8" />
 
 
+# How do you play Craps?
+First, everyone rolls two dice. The Highest roller sets the bet amount, and all other betters must match the bet. On the Come Out Roll, The Roller bets on "Pass", which is either a 7 or an 11. All others bet on "Crap", aiming for a 2, 3, or 12. If the first roll is not any of those mentioned numbers, the rolled number becomes "The Point". Pass bets win if the Roller now rolls the Point before hitting a 7, while Crap bets hit if the Roller hits a 7 before the Point.
+
+# When does a Player Win?
+A player either wins on the come out roll from hitting a 7 or an 11, or from rolling the point before rolling a 7.
+
+# What code components are necessary to build the game?
+Scanner object is needed, Math.random for the dice, and if statements to check if the dice rolled the right numbers. 
+
+# Where does DeMorgan's law apply to this logic? 
+DeMorgan's law checks if the currentRoll isn't the point and currentRoll isn't 7. We use DeMorgan's through !(a||b) rather than (!a && !b).
+
+
+
 
   
 
