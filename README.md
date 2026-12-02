@@ -13,6 +13,14 @@ Day 2:
   
   <img width="546" height="90" alt="image" src="https://github.com/user-attachments/assets/bd842c42-8c9e-4408-b9a8-b6febfdb5d1b" />
 
+Day 3: 
+  Completed logic for Substring end index for first initial, and substring with random start and + 3 for mastery check, using Math.random multiply by length
+  
+  <img width="585" height="122" alt="image" src="https://github.com/user-attachments/assets/76919442-e14c-4749-a3b5-4ceaa3504cea" />
+
+  <img width="837" height="136" alt="image" src="https://github.com/user-attachments/assets/29695094-3ce1-4216-bc9f-d35e90d532a8" />
+
+
 
   
 
