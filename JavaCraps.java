@@ -5,22 +5,41 @@ public class JavaCraps {
         
         // TODO 1: Object Creation 
         // Instantiate a new Scanner object named 'input' to read from System.in
+
+        //Scanner syntax (new Scanner(System.in) for mastery check
         Scanner input = new Scanner(System.in);
         
         
         boolean keepPlaying = true;
         System.out.println("🎲 Welcome to Street Craps! 🎲");
-        
+
+        //Substring end index for first initial for mastery check 
+        System.out.print("Enter your name: ");
+        String name = input.nextLine();
+        String firstInitial = name.substring(0, 1);
+
+        //Substring Password 3 (substring with random start and +3) mastery check
+        String word = "TablePassword";
+        //Math.random usage multiply by length for mastery check
+        int randomNumber = (int)(Math.random() * (word.length() - 2));
+        String password = firstInitial + word.substring(randomNumber, randomNumber + 3);
+
+
         // Main game loop
         while (keepPlaying) {
             System.out.println("\n--- NEW ROUND ---");
+            System.out.println("Welcome to Craps " + name + ", your table password is: " + password);
             System.out.println("Press Enter to roll the Come Out roll...");
+            
+            //input.nextline() for mastery check
             input.nextLine();
             
             // TODO 2: Static Math Class
             // Use Math.random() to simulate rolling two 6-sided dice.
             // Remember Math.random() returns a double from 0.0 to 0.999... 
             // You must cast it to an (int) and shift the range to 1-6.
+
+            //Math.random usage for mastery check, cast to int
             int dice1 = (int)(Math.random() * 6) + 1;
             int dice2 = (int)(Math.random() * 6) + 1;
 
@@ -77,11 +96,21 @@ public class JavaCraps {
             // We cannot use == to compare Strings in Java because they are Objects.
             // Update the condition below to check if 'response' equals "yes".
             if (response.equals("yes")) {
-                keepPlaying = true;
+                //Check if table password is the same as the response given
+                System.out.println("What is the table password?");
+                String response2 = input.nextLine();
+                if (response2.equals(password)) {
+                    keepPlaying = true;
+                } else {
+                    keepPlaying = false;
+                }
             } else {
                 keepPlaying = false;
                 System.out.println("Thanks for playing!");
             }
+
+
+
         }
         
         input.close();
