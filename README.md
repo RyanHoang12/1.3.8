@@ -1,7 +1,7 @@
 # 1.3.8
 
-Day 1: Create Backlog blah blah blah
+BACKLOG:
 
-Day 2: Start on TODO's
 
-Day 3: Complete TODO's and start to add more Chapter 2 elements
+Day 1:
+  Scanner Initialization and input handling: Initialized Scanner input = new Scanner(System.in) on line 10 and used Math.random for the dice, casting it into an int.
